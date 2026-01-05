@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin | Nan-Nay</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body { background: #eef2f5; }
+
+    /* SIDEBAR */
+    .sidebar {
+      width: 260px;
+      height: 100vh;
+      background: #138d75;
+      padding: 25px;
+      color: white;
+      position: fixed;
+    }
+
+    .sidebar h3 {
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      text-decoration: none;
+      padding: 12px 10px;
+      color: white;
+      font-size: 15px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      transition: 0.25s;
+    }
+
+    .sidebar a i {
+      margin-right: 8px;
+      font-size: 18px;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background: #0e6f5d;
+      padding-left: 18px;
+    }
+
+    /* CONTENT */
+    .content {
+      margin-left: 260px;
+      padding: 35px;
+    }
+
+    .stat-card {
+      padding: 25px;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+
+    .table-wrapper {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <h3>Nan-Nay Admin</h3>
+
+  <a href="dashboard_admin.html" class="active"><i class="bi bi-speedometer2"></i> Dashboard</a>
+  <a href="kelola_produk.html"><i class="bi bi-bag"></i> Kelola Produk</a>
+  <a href="#"><i class="bi bi-receipt"></i> Kelola Pesanan</a>
+  <a href="#"><i class="bi bi-people"></i> Kelola User</a>
+  <a href="login_admin.html"><i class="bi bi-box-arrow-right"></i> Logout</a>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="content">
+
+  <h2 class="fw-bold mb-4">Dashboard Admin</h2>
+
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="stat-card">
+        <h6>Total Produk</h6>
+        <h3 class="fw-bold text-primary">12</h3>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="stat-card">
+        <h6>Total Pesanan</h6>
+        <h3 class="fw-bold text-success">152</h3>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="stat-card">
+        <h6>Pesanan Hari Ini</h6>
+        <h3 class="fw-bold text-warning">18</h3>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="stat-card">
+        <h6>Total User</h6>
+        <h3 class="fw-bold text-danger">89</h3>
+      </div>
+    </div>
+  </div>
+
+  <h4 class="fw-bold mt-5 mb-3">Pesanan Terbaru</h4>
+
+  <div class="table-wrapper">
+    <table class="table table-bordered">
+      <thead class="table-success">
+        <tr>
+          <th>ID</th>
+          <th>User</th>
+          <th>Produk</th>
+          <th>Status</th>
+          <th>Tanggal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ORD-2021</td>
+          <td>Rani</td>
+          <td>Dadar Gulung Mix 20 pcs</td>
+          <td><span class="badge bg-warning">Diproses</span></td>
+          <td>12/01/2025</td>
+        </tr>
+        <tr>
+          <td>ORD-2010</td>
+          <td>Farhan</td>
+          <td>Dadar Gulung Cokelat</td>
+          <td><span class="badge bg-success">Selesai</span></td>
+          <td>11/01/2025</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+</body>
+</html>
